@@ -24,6 +24,8 @@ public class ToDoList {
             System.out.println("3. Update Task");
             System.out.println("4. Delete Task");
             System.out.println("5. Search Task");
+            System.out.println("6. Export Tasks to File");
+            System.out.println("7. Read Saved Task File");
             System.out.println("0. Back to Main Menu");
 
             System.out.print("\nEnter your choice: ");
@@ -51,6 +53,14 @@ public class ToDoList {
 
                     case 5:
                         new SearchTask(sc, userId).search();
+                        break;
+
+                    case 6:
+                        new TaskFileHandler(userId).exportTasks();
+                        break;
+
+                    case 7:
+                        new TaskFileHandler(userId).readTasks();
                         break;
 
                     case 0:
