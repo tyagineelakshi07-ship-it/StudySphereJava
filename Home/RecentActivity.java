@@ -1,4 +1,3 @@
-
 package Home;
 
 import Database.DBConnection;
@@ -77,3 +76,4 @@ public class RecentActivity {
         }
     }
 }
+
